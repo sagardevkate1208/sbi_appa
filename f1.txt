@@ -1,0 +1,3 @@
+adding text in f1 file
+java is easy 
+java is developed by james gosling
